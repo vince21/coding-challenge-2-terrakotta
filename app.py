@@ -61,29 +61,6 @@ def create_todo():
     # TODO: Implement this endpoint
     pass
 
-@app.route('/todos/<int:todo_id>', methods=['PUT'])
-def update_todo(todo_id):
-    """
-    Update an existing todo.
-
-    Expected request body:
-        {
-            "title": "Todo title",
-            "completed": false  (optional, defaults to false)
-        }
-
-    Returns:
-        JSON response with the updated todo
-
-    Example response:
-        {
-            "todo": {"id": 3, "title": "Updated todo", "completed": true}
-        }
-    """
-    # TODO: Implement this endpoint
-    pass
-
-
 @app.route('/todos/search', methods=['GET'])
 def search_todos():
     """

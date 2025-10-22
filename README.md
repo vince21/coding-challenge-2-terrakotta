@@ -51,24 +51,6 @@ Retrieve all todos. Supports optional filtering by completion status.
 }
 ```
 
-### GET /todos/search
-Search todos by title (case-insensitive).
-
-**Query Parameters:**
-- `q` - Search query string (required)
-
-**Example:**
-- `GET /todos/search?q=groceries` - Search for todos containing "groceries"
-
-**Response:**
-```json
-{
-    "todos": [
-        {"id": 1, "title": "Buy groceries", "completed": false}
-    ]
-}
-```
-
 ### POST /todos
 Create a new todo.
 
@@ -84,6 +66,24 @@ Create a new todo.
 ```json
 {
     "todo": {"id": 3, "title": "New todo", "completed": false}
+}
+```
+
+### Bonus: GET /todos/search
+Search todos by title (case-insensitive).
+
+**Query Parameters:**
+- `q` - Search query string (required)
+
+**Example:**
+- `GET /todos/search?q=groceries` - Search for todos containing "groceries"
+
+**Response:**
+```json
+{
+    "todos": [
+        {"id": 1, "title": "Buy groceries", "completed": false}
+    ]
 }
 ```
 
